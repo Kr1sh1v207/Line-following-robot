@@ -1,0 +1,54 @@
+# System files
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.sudo_as_admin_successful
+.Xauthority
+.xsession-errors
+.xsession-errors.old
+
+# Claude files
+.claude.json
+.claude.json.backup
+.claude/
+
+# Directories
+.cache/
+.config/
+.local/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Public/
+Templates/
+Videos/
+
+# Named pipes
+.lgd-nfy0
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
